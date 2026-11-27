@@ -1,0 +1,38 @@
+# Local dependency and build artifacts
+/.cache/
+__pycache__/
+*.py[cod]
+.venv/
+/frontend/.next/
+/frontend/node_modules/
+/frontend/next-env.d.ts
+*.tsbuildinfo
+
+# Local configuration, visits, and footage
+/backend/data/
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+!/backend/assets/gate-sample.mp4
+
+# Downloaded or exported model weights
+/models/
+/backend/models/
+*.onnx
+*.onnx.data
+*.onnx.part
+*.ort
+*.pt
+*.pth
+*.safetensors
+*.ckpt

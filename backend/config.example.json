@@ -1,0 +1,12 @@
+{
+  "source": {
+    "kind": "camera",
+    "address": "0"
+  },
+  "gate": {
+    "axis": "x",
+    "position": 0.52,
+    "inbound": "increasing"
+  },
+  "analysis_fps": 5
+}

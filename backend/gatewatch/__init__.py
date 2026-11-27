@@ -1,0 +1,1 @@
+"""Local truck gate monitoring."""
